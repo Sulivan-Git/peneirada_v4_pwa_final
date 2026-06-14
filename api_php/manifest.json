@@ -1,0 +1,21 @@
+{
+  "name": "Peneirada FC",
+  "short_name": "Peneirada",
+  "description": "Sua rede social de atletas e olheiros.",
+  "start_url": "index.php",
+  "display": "standalone",
+  "background_color": "#009739",
+  "theme_color": "#009739",
+  "icons": [
+    {
+      "src": "../imagens/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../imagens/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
