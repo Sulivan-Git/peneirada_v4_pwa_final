@@ -1,7 +1,5 @@
 # 📱 Como Instalar o Peneirada no seu Celular (PWA)
 
-Transforme o site em um aplicativo real para a sua apresentação!
-
 ## No Android (Chrome)
 1.  Abra o navegador **Chrome**.
 2.  Acesse o endereço do seu notebook: `http://192.168.30.106:1521`.
@@ -17,12 +15,3 @@ Transforme o site em um aplicativo real para a sua apresentação!
 4.  Role para baixo e toque em **"Adicionar à Tela de Início"**.
 5.  Toque em **"Adicionar"** no canto superior direito.
 6.  Pronto! O app aparecerá na sua tela de início.
-
----
-
-### Por que isso é legal para a apresentação?
-*   **Sem Barra de Endereços:** Quando você abre pelo ícone, o site ocupa a tela inteira, parecendo um app nativo.
-*   **Profissionalismo:** Mostra que você entende de tecnologias modernas de web (PWA).
-*   **Facilidade:** Você não precisa subir nada para a App Store ou Play Store para demonstrar o conceito.
-
-**Dica:** Teste isso antes da apresentação para garantir que o ícone ficou bonito na sua tela! ⚽️🚀
