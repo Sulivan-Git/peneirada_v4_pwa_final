@@ -1,7 +1,5 @@
 # 🚀 Como Rodar o Peneirada Localmente (Docker)
 
-Siga estes passos para ter o site funcionando no seu notebook para a apresentação do dia 20.
-
 ## 1. Pré-requisitos
 *   Ter o **Docker Desktop** instalado e aberto.
 
@@ -31,7 +29,4 @@ O Docker já tenta importar automaticamente, mas se não funcionar:
 ## 📱 Como mostrar no Celular
 1.  Descubra o IP do seu notebook (digite `ipconfig` no terminal e procure por `IPv4 Address`).
 2.  No celular (conectado ao mesmo Wi-Fi), digite: `http://SEU_IP:1521`.
-3.  O site abrirá com o visual mobile que eu criei!
-
----
-**Dica para a apresentação:** Deixe o Docker rodando antes de começar e teste o acesso pelo celular 10 minutos antes. Boa sorte! ⚽️🏆
+3.  O site abrirá com o visual mobile.
